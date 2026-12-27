@@ -1,0 +1,21 @@
+
+# Environment variables
+.env
+.env.*
+
+# Allow the example environment file
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
