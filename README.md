@@ -153,13 +153,13 @@ Weather_Data_Pipeline/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vimaldwivedi23/Weather-Data-Pipeline-System.git
 ```
 
 ### Step 2: Navigate to Project Folder
 
 ```bash
-cd Weather_Data_Pipeline
+cd Weather-Data-Pipeline-System
 ```
 
 ### Step 3: Install Dependencies
